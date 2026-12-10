@@ -82,5 +82,625 @@
    "OptiScaler/menu/menu_common.cpp"
   ],
   "why": "DLL 名 + 版本号，参考汉化版保持英文"
+ },
+ "%s": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "(?)": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%s%s": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "000000": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "x": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "R": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ " | ": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "D3D11 %s| %s %d.%d.%d%s": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "D3D12 %s| %s %d.%d.%d": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "FFX FG": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "fakenvapi": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "RCAS": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "OptiSharpen": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "DLAA": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "HDR": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "0": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "1": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "2": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "3": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "4": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "8": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "16": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%dx%d -> %dx%d (%.1f) [%dx%d (%.1f)]": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%d": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "0000x0000 -> 0000x0000 (0.0) [0000x0000 (0.0)] 0000000": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%08x, %s->%s, Count: %llu, %s": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "DlssNrExposureScan": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "F5LUT": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "Optical F5Low": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "MFG": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "FGId：%llu，RfxId：%llu": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%-12s %4.1fms": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "(DXVK) ": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%.0f px": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%.2f ms": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%+.1f EV": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%.2f sigma": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "%.0f fps": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "x##postlutremove": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "Optical F5Low：": {
+  "seen_in": [
+   "OptiScaler/menu/menu_common.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ "EWA Robidoux": {
+  "seen_in": [
+   "OptiScaler/dlssnr/DlssNr_Menu.cpp"
+  ],
+  "why": "按原样保留英文（技术名/缩写/格式占位），0.1.42 词表中 zh == en"
+ },
+ " code is a lab reference only (set NR_HOST_LAB=1)": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " does not exist": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp",
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " extends beyond ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " failed (D3D12 status 0x": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " failed (NVAPI status ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " flags": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " has a 'prepare' but no record bytes in ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " has no name or offset": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " is ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " is too small": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " kernels cannot run on this GPU (architecture 0x": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ " line ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ") in the kernel folders": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ", the plan ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ", the plan's is ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "-byte parameter block": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ": launch ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ": missing ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ": no kernel takes the ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ ": the manifest names ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NR_HOST_BARRIERS must be all or inferred": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NR_HOST_CODE must be sm86, sm89 or sm120 for the FP8 models": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NR_HOST_CODE must be sm86, sm89 or sm120 for the INT8 models": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NR_HOST_CODE must be sm86, sm89, sm120, sm86ptx or nvidia": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NR_HOST_LAYOUT must be 3108 or 3109": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "NvAPI_Initialize failed": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "cannot read ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "empty plan ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "empty records manifest ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "frame ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "frame dimensions exceed D3D12's texture limit": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "invalid launch index in ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "invalid or duplicate record in ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "kernel folder ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "launch ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp",
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "missing file ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "missing plan ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "missing records ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "missing trained FP8 equivalent for launch ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no *_manifest.txt in kernel folder ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no NVIDIA GPU has the D3D12 adapter's LUID": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no Swin width in ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no colour or output resource": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no grid rule for ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no kernel folders (NR_HOST_ASSETS)": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "no kernel for launch ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "record ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "set ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "style ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "the ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "the NVIDIA driver lacks the CUDA-on-D3D12 entry points the host needs (update the driver)": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "the NvAPI architecture query is unavailable": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "the colour/output size differs from the host's ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "the system's nvapi64.dll is not available (no NVIDIA driver?)": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "this GPU (architecture 0x": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHost.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown error": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrFfnV2.cpp"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown kernel ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown plan symbol ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown style field ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown surface role ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown tensor layout ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
+ },
+ "unknown texture role ": {
+  "seen_in": [
+   "OptiScaler/dlssnr/engine_nvfp4/wilsjo/NrHostPlan.h"
+  ],
+  "why": "库内诊断异常串（Fail 抛 runtime_error），不进入菜单，保持英文"
  }
 }
