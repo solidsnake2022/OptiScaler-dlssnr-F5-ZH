@@ -112,8 +112,7 @@ dict/
   untranslated.json     判定「保持英文」的串，附理由（自动生成 + 人工补）。
                         scan_strings.py 会把它算作已知，否则这些串每轮都会被重新扫出来
 overlay/
-  OptiScaler/menu/font/ChineseGlyphRanges.h   CJK 字形范围表
-  font/wqy-microhei.ttc                       文泉驿微米黑（内置 Hack 无汉字字形）
+  OptiScaler/menu/font/ZhFont.h               内置中文子集字体（文泉驿微米黑，界面用字）
 scripts/
   apply_patch.py        重放器（结构规则 + 字面量 + 覆盖）
   sync_upstream.sh      同步上游源码，保留本仓库资产

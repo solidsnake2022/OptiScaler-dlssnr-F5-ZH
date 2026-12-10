@@ -53,8 +53,8 @@ try {
     Pop-Location
 }
 
-# 3. 收集产物。上游的 Release 后置事件已经把运行库、Licenses、setup 脚本、
-#    以及我们的 font\ 都拷进 x64\Release\a\，整目录拿走即可。
+# 3. 收集产物。上游的 Release 后置事件已经把运行库、Licenses、setup 脚本
+#    都拷进 x64\Release\a\，整目录拿走即可。
 $prod = Join-Path $SourceDir "x64\Release\a"
 if (-not (Test-Path $prod)) { throw "找不到构建产物: $prod" }
 
@@ -171,8 +171,6 @@ if ($F5LowSourceZip) {
 # 6. 自检：汉化版的两个标志物必须在产物里，否则说明补丁没生效就打包了
 $dll = Join-Path $OutDir "OptiScaler.dll"
 if (-not (Test-Path $dll)) { throw "产物缺 OptiScaler.dll" }
-$font = Join-Path $OutDir "font\wqy-microhei.ttc"
-if (-not (Test-Path $font)) { throw "产物缺 font\wqy-microhei.ttc —— 中文字体会渲染不出来" }
 
 # 上游 $sourceFiles 里每个都必须在（少一个就是静默缺件）
 foreach ($f in @('OptiScaler.ini', 'INSTALL-DLSSNR.md', 'TROUBLESHOOTING.md', 'LICENSE')) {

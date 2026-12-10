@@ -63,7 +63,6 @@
 | `OptiScaler.dll` | 主程序，已汉化 |
 | `nvngx.dll_dlssnr.dll` | 转发器 |
 | `OptiScaler/` | XeSS、FidelityFX、DirectX 运行库 |
-| `font/wqy-microhei.ttc` | 界面中文字体 |
 | `OptiScaler.ini`、`setup_windows.bat`、`setup_linux.sh` | 配置与安装脚本 |
 | `SHA256SUMS.txt` | 文件校验和，可用 `sha256sum -c` 验证 |
 | `README.md`、`INSTALL-DLSSNR.md`、`LICENSE`、`docs/` | 文档与许可 |
